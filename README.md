@@ -32,9 +32,4 @@ El sistema actúa como un contable autónomo que trabaja 24/7:
 
 ---
 
-## 🚀 Instalación y Uso
 
-### 1. Clonar el repositorio
-```bash
-git clone [https://github.com/TU_USUARIO/TU_REPO.git](https://github.com/TU_USUARIO/TU_REPO.git)
-cd TU_REPO
